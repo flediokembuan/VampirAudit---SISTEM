@@ -59,20 +59,55 @@ Sistem informasi berbasis web (*client-server*) untuk pemantauan dan audit efisi
 
 ## Screenshot
 
-**[L-01 / UC-01] Login System Multi-Role & RBAC**
+<!-- Siapkan screenshot aplikasi untuk setiap use case (UC-01 s/d UC-11) dan validasi input. Simpan file gambar di folder docs/screenshots/ dengan nama file yang sesuai di bawah ini. -->
 
-![L-01 Login System](docs/screenshots/01_halaman_utama.png)
+**[UC-01] Autentikasi & Login System**
 
-**[L-04 / UC-08 & UC-09] Fast-Input Audit Spesifikasi PC (Dropdown RAM/SSD & Toggle Rusak)**
+![UC-01 Autentikasi & Login System](docs/screenshots/01_uc01_login.png)
 
-![L-04 Fast-Input Audit PC](docs/screenshots/02_uc08_audit.png)
+**[UC-02] Kelola User & Hak Akses (RBAC)**
 
-**Validasi Input Sistem (SRS 5.5)**
+![UC-02 Kelola User & Hak Akses](docs/screenshots/02_uc02_users.png)
 
-Validasi kelengkapan data diterapkan pada seluruh modul:
-- `standby_watt` wajib berupa angka positif (> 0 Watt), kombinasi RAM, SSD, dan Watt tidak boleh duplikat.
-- Email pengguna berstatus *Unique Key*, akun nonaktif (`is_active = false`) ditolak saat login.
-- Validasi beban MCB memberikan indikator *overload warning* jika melampaui ambang batas aman.
+**[UC-03] Kelola Master Data Perangkat (Spesifikasi PC)**
+
+![UC-03 Kelola Master Data Perangkat](docs/screenshots/03_uc03_master_pc.png)
+
+**[UC-04] Memantau Dasbor Energi 6 Lab**
+
+![UC-04 Memantau Dasbor Energi 6 Lab](docs/screenshots/04_uc04_dashboard_energi.png)
+
+**[UC-05] Mengirim Report Incident Tegangan**
+
+![UC-05 Mengirim Report Incident Tegangan](docs/screenshots/05_uc05_kirim_insiden.png)
+
+**[UC-06] Menerima Feed Incident Real-Time**
+
+![UC-06 Menerima Feed Incident Real-Time](docs/screenshots/06_uc06_feed_insiden.png)
+
+**[UC-07] Memantau Beban Panel MCB 10A/40A**
+
+![UC-07 Memantau Beban Panel MCB](docs/screenshots/07_uc07_beban_panel.png)
+
+**[UC-08] Fast-Input Audit Spesifikasi PC**
+
+![UC-08 Fast-Input Audit Spesifikasi PC](docs/screenshots/08_uc08_fast_input_audit.png)
+
+**[UC-09] Menandai Status PC Rusak**
+
+![UC-09 Menandai Status PC Rusak](docs/screenshots/09_uc09_status_pc_rusak.png)
+
+**[UC-10] Memantau Dasbor Eksekutif**
+
+![UC-10 Memantau Dasbor Eksekutif](docs/screenshots/10_uc10_dasbor_eksekutif.png)
+
+**[UC-11] Mengunduh Laporan Resmi PDF**
+
+![UC-11 Mengunduh Laporan Resmi PDF](docs/screenshots/11_uc11_unduh_laporan_pdf.png)
+
+**Validasi Input & Penanganan Error**
+
+![Validasi Input & Pesan Error](docs/screenshots/12_validasi_input.png)
 
 ## Teknologi
 
