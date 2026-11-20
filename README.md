@@ -59,55 +59,35 @@ Sistem informasi berbasis web (*client-server*) untuk pemantauan dan audit efisi
 
 ## Screenshot
 
-<!-- Siapkan screenshot aplikasi untuk setiap use case (UC-01 s/d UC-11) dan validasi input. Simpan file gambar di folder docs/screenshots/ dengan nama file yang sesuai di bawah ini. -->
+<!-- Siapkan screenshot aplikasi untuk setiap layar prototipe antarmuka (L-01 s/d L-06) dan contoh validasi input. Simpan file gambar di folder docs/screenshots/ dengan nama file yang sesuai di bawah ini. -->
 
-**[UC-01] Autentikasi & Login System**
+**[L-01] Autentikasi & Login System (UC-01)**
 
-![UC-01 Autentikasi & Login System](docs/screenshots/01_uc01_login.png)
+![L-01 Autentikasi & Login System](docs/screenshots/l01_login_system.png)
 
-**[UC-02] Kelola User & Hak Akses (RBAC)**
+**[L-02] Dasbor Energi 6 Lab & Form Lapor Insiden (UC-04, UC-05)**
 
-![UC-02 Kelola User & Hak Akses](docs/screenshots/02_uc02_users.png)
+![L-02 Dasbor Energi 6 Lab & Form Lapor Insiden](docs/screenshots/l02_dasbor_energi.png)
 
-**[UC-03] Kelola Master Data Perangkat (Spesifikasi PC)**
+**[L-03] Kelola Master Data Perangkat & User RBAC (UC-02, UC-03)**
 
-![UC-03 Kelola Master Data Perangkat](docs/screenshots/03_uc03_master_pc.png)
+![L-03 Kelola Master Data Perangkat & User](docs/screenshots/l03_master_data_user.png)
 
-**[UC-04] Memantau Dasbor Energi 6 Lab**
+**[L-04] Fast-Input Audit Spesifikasi PC - Mobile (UC-08, UC-09)**
 
-![UC-04 Memantau Dasbor Energi 6 Lab](docs/screenshots/04_uc04_dashboard_energi.png)
+![L-04 Fast-Input Audit Spesifikasi PC](docs/screenshots/l04_fast_input_audit.png)
 
-**[UC-05] Mengirim Report Incident Tegangan**
+**[L-05] Monitoring Panel MCB 10A/40A & Live Feed (UC-06, UC-07)**
 
-![UC-05 Mengirim Report Incident Tegangan](docs/screenshots/05_uc05_kirim_insiden.png)
+![L-05 Monitoring Panel MCB & Live Feed](docs/screenshots/l05_monitoring_panel_mcb.png)
 
-**[UC-06] Menerima Feed Incident Real-Time**
+**[L-06] Dasbor Ringkasan Eksekutif & Unduh PDF (UC-10, UC-11)**
 
-![UC-06 Menerima Feed Incident Real-Time](docs/screenshots/06_uc06_feed_insiden.png)
-
-**[UC-07] Memantau Beban Panel MCB 10A/40A**
-
-![UC-07 Memantau Beban Panel MCB](docs/screenshots/07_uc07_beban_panel.png)
-
-**[UC-08] Fast-Input Audit Spesifikasi PC**
-
-![UC-08 Fast-Input Audit Spesifikasi PC](docs/screenshots/08_uc08_fast_input_audit.png)
-
-**[UC-09] Menandai Status PC Rusak**
-
-![UC-09 Menandai Status PC Rusak](docs/screenshots/09_uc09_status_pc_rusak.png)
-
-**[UC-10] Memantau Dasbor Eksekutif**
-
-![UC-10 Memantau Dasbor Eksekutif](docs/screenshots/10_uc10_dasbor_eksekutif.png)
-
-**[UC-11] Mengunduh Laporan Resmi PDF**
-
-![UC-11 Mengunduh Laporan Resmi PDF](docs/screenshots/11_uc11_unduh_laporan_pdf.png)
+![L-06 Dasbor Ringkasan Eksekutif & Unduh PDF](docs/screenshots/l06_dasbor_eksekutif.png)
 
 **Validasi Input & Penanganan Error**
 
-![Validasi Input & Pesan Error](docs/screenshots/12_validasi_input.png)
+![Validasi Input](docs/screenshots/validasi_input.png)
 
 ## Teknologi
 
