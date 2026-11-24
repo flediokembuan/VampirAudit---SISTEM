@@ -4,6 +4,7 @@ Sistem informasi berbasis web (*client-server*) untuk pemantauan dan audit efisi
 
 ![Halaman utama](docs/screenshots/01_halaman_utama.png)
 
+
 | | |
 |---|---|
 | **Mata kuliah** | System Analysis and Design — Fakultas Ilmu Komputer, Universitas Klabat |
@@ -11,7 +12,7 @@ Sistem informasi berbasis web (*client-server*) untuk pemantauan dan audit efisi
 | **Objek / studi kasus** | 6 Ruang Laboratorium Komputer dan Fasilitas, Universitas Klabat (UNKLAB) |
 | **Model SDLC** | Incremental Model (4 Increment berurutan + Integrasi & Pengujian Akhir) |
 | **Dokumen SRS** | [docs/SAD_FP_Sistem_Audit_Listrik_Vampir_SRS.pdf](docs/SAD_FP_Sistem_Audit_Listrik_Vampir_SRS.pdf) |
-| **Prototipe UI** | [https://stitch.google.com/projects/1475919140937090940](https://stitch.google.com/projects/1475919140937090940) |
+| **Prototipe UI** | [https://www.figma.com/design/aA82Q4acYYYCiQ2SJ6VglT/VampirAudit--prototype-?node-id=0-1&t=gVgbNNth8GJ5PIkJ-1](https://www.figma.com/design/aA82Q4acYYYCiQ2SJ6VglT/VampirAudit--prototype-?node-id=0-1&t=gVgbNNth8GJ5PIkJ-1) |
 
 ## Anggota Kelompok
 
@@ -265,7 +266,7 @@ Ringkasan rancangan; detail lengkap tertera pada dokumen SRS:
 | Activity dan sequence diagram | SRS Bagian 6.4 dan 7.1 | AD-01 s.d. AD-08 & SD-01 s.d. SD-08 (Halaman 23–38) |
 | Class diagram | SRS Bagian 7.2 (Halaman 38–41) | `docs/diagrams/class_diagram.png` |
 | Model data (ERD) dan kamus data | SRS Bagian 8 (Halaman 41–43) | `docs/diagrams/erd_data_model.png` (7 Tabel Utama) |
-| Prototipe UI | SRS Bagian 9 (Halaman 43–50) | [Google Stitch Project](https://stitch.google.com/projects/1475919140937090940) |
+| Prototipe UI | SRS Bagian 9 (Halaman 43–50) | [Figma Project](https://www.figma.com/design/aA82Q4acYYYCiQ2SJ6VglT/VampirAudit--prototype-?node-id=0-1&t=gVgbNNth8GJ5PIkJ-1) |
 
 ![Class diagram](docs/diagrams/class_diagram.png)
 
